@@ -1,27 +1,82 @@
-# Portfolio
+# 🧾 Portfolio Website – DEPI Final Project
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.3.
+This is a responsive **portfolio website** built using **Angular** as part of the *"Software Development – Front-End Developer"* track under the [**Digital Egypt Pioneers Initiative (DEPI)**](https://depi.gov.eg/), led by the **Ministry of Communications and Information Technology (MCIT), Egypt**, and delivered in collaboration with **YAT Learning Centers**.
 
-## Development server
+Our project was selected as **one of the top submissions** out of 115+ teams — a testament to the hard work, teamwork, and technical skills we applied throughout this journey.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## 🚀 Project Overview
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+This website showcases a modern, user-centric design with smooth navigation, interactivity, and a mobile-first responsive layout. Built entirely with Angular and enhanced with Bootstrap, SCSS, and jQuery/AJAX.
 
-## Build
+> 👨‍💻 Team Size: 6 members  
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+---
 
-## Running unit tests
+## 🛠️ Tech Stack
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- **Angular CLI** v18.2.3  
+- **TypeScript**  
+- **SCSS**  
+- **Bootstrap 5**  
+- **jQuery**  
+- **AJAX**  
+- **Responsive Media Queries**  
+- **UI/UX Design Best Practices**
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## ⚙️ Features
 
-## Further help
+- 🔁 Angular Routing with modular structure  
+- 🧩 Reusable Angular Components  
+- 📩 Reactive Forms for contact handling  
+- 📱 Mobile-first responsive design using media queries  
+- 🎨 Modern UI & smooth UX  
+- 🌐 Cross-browser compatibility  
+- ⚡ Dynamic content interaction using jQuery & AJAX
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+
+## 📂 Repository
+
+🔗 [GitHub Repo – DEPI Final Project] https://github.com/Mark-Atef/DEPI-Front_End-Graduation_Project-With-Angular.git
+
+---
+
+## 🧠 Lessons Learned
+
+- Building dynamic and component-based front-end apps using Angular  
+- Implementing reusable and maintainable SCSS styling  
+- Designing fully responsive layouts with a mobile-first approach  
+- Enhancing UI interactions with jQuery and AJAX  
+- Applying clean architecture and modular design in real-world projects  
+- Collaborating effectively in a front-end team environment
+
+---
+
+## 🙌 Acknowledgments
+
+A huge thank you to:
+
+- **MCIT** – Ministry of Communications and Information Technology, Egypt  
+- **DEPI** – Digital Egypt Pioneers Initiative  
+- **YAT Learning Centers**  
+
+For enabling this learning journey and giving us the opportunity to build and showcase our skills.
+
+---
+
+## 📬 Contact
+
+Feel free to reach out:
+
+- 📧 Email: yacoub.markatef@gmail.com  
+- 💼 LinkedIn: [www.linkedin.com/in/mark-yacoub-005711255](https://www.linkedin.com/in/mark-yacoub-005711255)  
+- 💻 GitHub: [github.com/Mark-Atef](https://github.com/Mark-Atef)
+
+---
+
+© 2025 Mark Atef | All rights reserved.
